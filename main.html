@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TrackInc – Finance Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+  <!-- LOGO -->
+  <div class="logo">
+    <span>track<span class="inc">Inc</span></span>
+  </div>
+
+  <!-- MENU -->
+  <ul class="menu">
+    <li class="active">
+      <img src="/Dashboard.png" alt="dashboard">
+      <span>Dashboard</span>
+    </li>
+
+    <li>
+      <img src="/Invoice.png" alt="invoices">
+      <span>Invoices</span>
+    </li>
+
+    <li>
+      <img src="/Proposals.png" alt="proposals">
+      <span>Proposals</span>
+    </li>
+
+    <li>
+      <img src="/Services.png" alt="services">
+      <span>Services</span>
+    </li>
+
+    <li>
+      <img src="/Transactions.png" alt="transactions">
+      <span>Transactions</span>
+    </li>
+
+    <li>
+      <img src="/Projects.png" alt="projects">
+      <span>Projects</span>
+    </li>
+
+    <li>
+      <img src="/Customers.png" alt="customers">
+      <span>Customers</span>
+    </li>
+  </ul>
+</aside>
+
+
+    <main class="main">
+      <!-- HEADER -->
+      <header class="topbar">
+        <div class="welcome">Hi, Welcome back <span>Robert!</span></div>
+
+        <div class="top-actions">
+          <div class="search-box">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/622/622669.png"
+              alt="search"
+            />
+            <input type="text" placeholder="Search..." />
+          </div>
+
+          <div class="icon">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/1827/1827349.png"
+              alt="notification"
+            />
+            <span class="dot"></span>
+          </div>
+
+          <img
+            class="profile"
+            src="/image4.png"
+            alt="profile"
+          />
+        </div>
+      </header>
+
+      <!-- FINANCE OVERVIEW -->
+      <section class="finance">
+        <h3>Finance Overview</h3>
+
+        <div class="cards">
+          <div class="card">
+            <div>
+              <h4>$ 2,77,120</h4>
+              <p>Sales</p>
+            </div>
+            <img
+              src="/Sales.png"
+              alt="sales"
+            />
+          </div>
+
+          <div class="card">
+            <div>
+              <h4>$ 60,100</h4>
+              <p>Expense</p>
+            </div>
+            <img
+              src="/Expense.png"
+              alt="expense"
+            />
+          </div>
+
+          <div class="card">
+            <div>
+              <h4>$ 57,230</h4>
+              <p>Profit</p>
+            </div>
+            <img
+              src="/Profit.png"
+              alt="profit"
+            />
+          </div>
+
+          <div class="card">
+            <div>
+              <h4>$ 1,60,124</h4>
+              <p>Income</p>
+            </div>
+            <img
+              src="/Income.png"
+              alt="income"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="projects">
+        <div class="projects-header">
+          <h4>Current Projects</h4>
+          <button class="btn">Create</button>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Project Name</th>
+              <th>Customer</th>
+              <th>Sent Date</th>
+              <th>Amount</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Travel app design</td>
+              <td>Jacob Jones</td>
+              <td>28 Oct 2022</td>
+              <td>$240.90</td>
+              <td><span class="badge sent">Sent</span></td>
+            </tr>
+            <tr>
+              <td>UX Research for Event app</td>
+              <td>Wade Warren</td>
+              <td>18 Oct 2022</td>
+              <td>$120.00</td>
+              <td><span class="badge draft">Draft</span></td>
+            </tr>
+            <tr>
+              <td>Redesign – Food delivery app</td>
+              <td>Annette Black</td>
+              <td>15 Oct 2022</td>
+              <td>$351.00</td>
+              <td><span class="badge paid">Paid</span></td>
+            </tr>
+            <tr>
+              <td>Web App – Online Learning</td>
+              <td>Cameron Williamson</td>
+              <td>15 Oct 2022</td>
+              <td>$240.90</td>
+              <td><span class="badge paid">Paid</span></td>
+            </tr>
+            <tr>
+              <td>Railway web casestudy</td>
+              <td>Robert Fox</td>
+              <td>13 Oct 2022</td>
+              <td>$153.00</td>
+              <td><span class="badge sent">Sent</span></td>
+            </tr>
+            <tr>
+              <td>Responsive web design</td>
+              <td>Floyd Miles</td>
+              <td>06 Oct 2022</td>
+              <td>$140.90</td>
+              <td><span class="badge rejected">Rejected</span></td>
+            </tr>
+            <tr>
+              <td>Music app design</td>
+              <td>Theresa Webb</td>
+              <td>04 Oct 2022</td>
+              <td>$345.90</td>
+              <td><span class="badge draft">Draft</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="events">
+        <h4>Events</h4>
+
+        <div class="events-list">
+          <div class="event">
+            <img src="/image.png" alt="User" />
+            <div class="event-info">
+              <p class="name">Wade Warren</p>
+              <span>🎂 Birthday · Today</span>
+            </div>
+            <button class="btn">Wish</button>
+          </div>
+
+          <div class="event">
+            <img src="/image2.png" alt="User" />
+            <div class="event-info">
+              <p class="name">Wade Warren</p>
+              <span>🎉 Joining Us · Today</span>
+            </div>
+            <button class="btn">Congratulations</button>
+          </div>
+
+          <div class="event">
+            <img src="/image3.png" alt="User" />
+            <div class="event-info">
+              <p class="name">Wade Warren</p>
+              <span>🏆 Work Anniversary · 7 Sep 2022</span>
+            </div>
+          </div>
+
+          <div class="event">
+            <img src="/image2.png" alt="User" />
+            <div class="event-info">
+              <p class="name">Wade Warren</p>
+              <span>⏳ 1 Month Remaining · 23 Sep 2022</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
